@@ -1,7 +1,7 @@
 # LLM-Learning 
 
 
- LLM Learning Journey
+ 🚀LLM Learning Journey
 
 Welcome to my AI & LLM Learning Journey!
 
@@ -37,45 +37,25 @@ Phase
 
 Topics
 
-1
+1 Python for AI/LLM Development
 
-Python for AI/LLM Development
+2 NumPy, Pandas and SQL
 
-2
+3 Machine Learning
 
-NumPy, Pandas and SQL
+4 Deep Learning with PyTorch
 
-3
+5 NLP and Transformers
 
-Machine Learning
+6 Generative AI and LLM Fundamentals
 
-4
+7 Prompt Engineering and LLM APIs
 
-Deep Learning with PyTorch
+8 RAG and Vector Databases
 
-5
+9 LangChain, LangGraph and AI Agents
 
-NLP and Transformers
-
-6
-
-Generative AI and LLM Fundamentals
-
-7
-
-Prompt Engineering and LLM APIs
-
-8
-
-RAG and Vector Databases
-
-9
-
-LangChain, LangGraph and AI Agents
-
-10
-
-FastAPI, Docker, Cloud and MLOps
+10 FastAPI, Docker, Cloud and MLOps
 
 🛠️ Technologies & Tools
 
